@@ -1,0 +1,16 @@
+# Known experiment versions; install on a compatible CUDA PyTorch runtime.
+# Recorded benchmark: Python 3.13.18, PyTorch 2.14.1+cu130.
+# Install torch/torchvision together according to your CUDA environment.
+ultralytics==8.4.251
+rfdetr[train]==1.13.2
+transformers==4.57.6
+torchmetrics
+pycocotools
+pandas
+numpy
+pillow
+opencv-python
+tqdm
+scikit-learn
+matplotlib
+pyyaml

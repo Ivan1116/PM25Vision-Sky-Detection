@@ -1,0 +1,12 @@
+{
+  "model": "EfficientNet-B0",
+  "task": "classification",
+  "epochs": 50,
+  "batch_size": 32,
+  "learning_rate": 0.0001,
+  "weight_decay": 0.0001,
+  "seed": 42,
+  "num_classes": 6,
+  "loss": "CrossEntropyLoss",
+  "selection_metric": "validation_macro_f1"
+}

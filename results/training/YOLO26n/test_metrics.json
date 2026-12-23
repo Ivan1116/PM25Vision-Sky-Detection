@@ -1,0 +1,10 @@
+{
+  "model": "YOLO26n",
+  "dataset": "PM25Vision Candidate",
+  "test_images": 2651,
+  "precision": 0.3340497788604029,
+  "recall": 0.5513017630487943,
+  "F1_from_mean_precision_recall": 0.4160205823658867,
+  "mAP50": 0.3747069478809098,
+  "mAP50_95": 0.35032427174221825
+}

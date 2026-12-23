@@ -1,0 +1,22 @@
+{
+  "model": "MobileNetV3-SSDLite",
+  "test_images": 2651,
+  "parameters": 2275820,
+  "best_epoch": 7,
+  "resolution": 640,
+  "confidence_threshold": 0.25,
+  "iou_threshold": 0.5,
+  "precision": 0.3079196810722351,
+  "recall": 0.587393581867218,
+  "Macro_F1": 0.38612356781959534,
+  "mAP50": 0.33586135506629944,
+  "mAP50_95": 0.29458650946617126,
+  "per_class": {
+    "Good": 0.5250400900840759,
+    "Moderate": 0.2664119005203247,
+    "Unhealthy_for_Sensitive_Groups": 0.3335387110710144,
+    "Unhealthy": 0.30131131410598755,
+    "Very_Unhealthy": 0.17656010389328003,
+    "Severe": 0.16465693712234497
+  }
+}

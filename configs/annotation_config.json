@@ -1,0 +1,9 @@
+{
+  "model": "nvidia/segformer-b0-finetuned-ade-512-512",
+  "model_revision": "489d5cd81a0b59fab9b7ea758d3548ebe99677da",
+  "sky_id": 2,
+  "min_sky_ratio": 0.02,
+  "min_box_fill": 0.5,
+  "transformers_version": "4.57.6",
+  "torch_version": "2.14.1+cu130"
+}

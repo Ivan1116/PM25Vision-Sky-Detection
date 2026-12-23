@@ -1,0 +1,18 @@
+{
+  "model": "efficientnet_b0",
+  "weights": "IMAGENET1K_V1",
+  "seed": 42,
+  "batch_size": 32,
+  "epochs": 50,
+  "learning_rate": 0.0001,
+  "weight_decay": 0.0001,
+  "aqi_mean": 122.41370831412326,
+  "aqi_std": 90.96495177987903,
+  "torch": "2.14.1+cu130",
+  "torchvision": "0.29.1+cu130",
+  "split_hashes": {
+    "train": "ea67d62b398c0616ff954e7d2ae43413cc2000ddb5cac3d9af1fe69dda83233d",
+    "val": "b17d7e866abd2772cdd7b07c6968e85954ae222ca709ebd34d8380b9b00ce167",
+    "test": "10434d7ef1b574956556be30b571abe2df6826dc03ca0e7b727d74c5f1715369"
+  }
+}

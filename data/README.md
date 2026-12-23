@@ -1,0 +1,3 @@
+# Dataset membership
+
+`split_membership.csv` is a research-derived list of 11,023 image identifiers, source filenames, source split, assigned station-group split and annotation status. It records exact selected membership but does not redistribute raw images, PM2.5 values or coordinates. Download the official [PM25Vision dataset](https://www.kaggle.com/datasets/deadcardassian/pm25vision) separately and check the publisher's terms. The candidate dataset uses only CANDIDATE rows; the other rows are kept for the audit trail. Rebuild inputs using the scripts and notebook workflow. All generated dataset ZIPs should stay outside Git.

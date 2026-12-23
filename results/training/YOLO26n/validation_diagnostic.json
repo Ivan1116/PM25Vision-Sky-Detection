@@ -1,0 +1,8 @@
+{
+  "images": 1533,
+  "mean_IoU": 0.9509813785552979,
+  "localization_IoU50": 0.9889106327462491,
+  "classification_accuracy": 0.41943900848010435,
+  "classification_macro_F1": 0.430900015415308,
+  "joint_accuracy": 0.41291585127201563
+}

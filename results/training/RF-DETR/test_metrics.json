@@ -1,0 +1,22 @@
+{
+  "model": "RF-DETR Base",
+  "test_images": 2651,
+  "parameters_M": 31.9,
+  "resolution": 616,
+  "metrics": {
+    "test/loss": 5.294425010681152,
+    "test/mAP_50_95": 0.3877665102481842,
+    "test/mAP_50": 0.40639355778694153,
+    "test/mAP_75": 0.3969099819660187,
+    "test/mAR": 0.9862808585166931,
+    "test/F1": 0.42288777232170105,
+    "test/precision": 0.4056878089904785,
+    "test/recall": 0.5576051473617554,
+    "test/AP/Good": 0.6175593733787537,
+    "test/AP/Moderate": 0.3580451011657715,
+    "test/AP/Unhealthy_for_Sensitive_Groups": 0.386910617351532,
+    "test/AP/Unhealthy": 0.3654516041278839,
+    "test/AP/Very_Unhealthy": 0.19219104945659637,
+    "test/AP/Severe": 0.406441330909729
+  }
+}
