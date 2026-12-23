@@ -72,3 +72,7 @@ The raw images, original metadata (including locations), full annotation report,
 ## Reference
 
 Ahmed et al., *Air Pollution Level Detection from Sky Images: A YOLO26n-based Deep Learning Framework*, Journal of Image and Graphics, 14(6), 2026, pp. 1029–1041. [DOI: 10.18178/joig.14.6.1029-1041](https://doi.org/10.18178/joig.14.6.1029-1041).
+
+## Comparison with the Original Paper
+
+[Full paper comparison and analysis](docs/PAPER_COMPARISON.md)
